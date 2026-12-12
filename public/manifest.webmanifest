@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "پلاک‌بین — پلاک‌خوان آفلاین",
+  "short_name": "پلاک‌بین",
+  "description": "سامانه کاملاً آفلاین پلاک‌خوان همزمان ۱۰ خودرو، دید در شب، لرزش‌گیر و نقشه مسیر روزانه.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0b0f14",
+  "background_color": "#080a0e",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
